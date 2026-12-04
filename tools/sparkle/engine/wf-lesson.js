@@ -42,6 +42,8 @@
     /* a tab always opens at its first step (Bethany, 22 Nov 2026); only a page reload keeps the saved step */
     if (!keepStep && window.OneStep && window.OneStep.ready) { var f0 = p.firstElementChild; while (f0 && /os-bar/.test(f0.className)) f0 = f0.nextElementSibling; if (f0) window.OneStep.reveal(f0); }
     window.scrollTo({ top: p.getBoundingClientRect().top + window.scrollY - $('.wl-top').offsetHeight - 8, behavior: 'instant' });
+    /* inside Canvas the lesson's frame is as tall as the lesson, so scrollTo moves nothing there: bring the top of the lesson into view on the Canvas page (course kit rule, 4 Dec 2026). Not on page load (keepStep). */
+    if (!keepStep && window.self !== window.top) { try { ($('.page-wrap') || document.body).scrollIntoView({ block: 'start' }); } catch (e) {} }
     if (sc) { sc.classList.remove('snap'); setTimeout(function () { sc.classList.add('snap'); snapClap(); }, 120); }
     if (tab === 'assign') { wonderBack(); if (WL4.sketchSize) setTimeout(WL4.sketchSize, 30); }
     S.tab = tab; save();

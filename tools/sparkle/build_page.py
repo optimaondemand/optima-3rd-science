@@ -254,6 +254,10 @@ def fill(m):
     if k == 'MODEL_SVG': return (LDIR / M['model']).read_text()
     return img[k]
 body = re.sub(r'\{\{(\w+)\}\}', fill, body)
+# Whole-lesson read-aloud player (the OAO drop-in snippet, same block as lessons 1.01-16.02) at the very top of the page:
+# the course kit store requires id="optima-read-aloud" at the top of every lesson (4 Dec 2026).
+_ra = ROOT / 'shared' / 'read-aloud.html'
+if _ra.exists(): body = body.replace('<div class="page-wrap">\n', '<div class="page-wrap">\n' + _ra.read_text(encoding='utf-8').rstrip('\n') + '\n', 1)
 SRC = ROOT / 'engine'
 css = (SRC / 'wf-film.css').read_text() + '\n' + (SRC / 'wf-lesson.css').read_text() + '\n' + (SRC / 'onestep.css').read_text()
 js = (SRC / 'wf-film.js').read_text() + '\n' + (SRC / 'wf-modules.js').read_text() + '\n' + (SRC / 'wf-lesson.js').read_text() + '\n' + (SRC / 'onestep.js').read_text()
