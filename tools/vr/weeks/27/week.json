@@ -143,7 +143,7 @@
    "dial": "Temperature",
    "up": "🔥 Warmer",
    "down": "❄️ Cooler",
-   "key": "0 °C: water freezes. 100 °C: water boils.",
+   "key": "0 °C (32 °F): water freezes. 100 °C (212 °F): water boils.",
    "tooHot": "Too hot for this job. Cool it a little.",
    "tooCold": "Not yet. Keep going.",
    "q2": "What is this change called?",
@@ -154,7 +154,7 @@
     "Change of state"
    ]
   },
-  "look": "A <b>temperature</b> dial and a photo of water. Temperature is how hot or cold something is. Water freezes at 0 °C and boils at 100 °C. The photo shows what the water looks like at that temperature.",
+  "look": "A <b>temperature</b> dial and a photo of water. Temperature is how hot or cold something is. Water freezes at 0 °C (32 °F) and boils at 100 °C (212 °F). The photo shows what the water looks like at that temperature.",
   "do": "Read the job. Drag the slider, or tap Warmer and Cooler. When the water changes, tap the name of the change.",
   "write": {
    "min": 20,

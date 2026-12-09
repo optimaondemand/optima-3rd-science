@@ -68,7 +68,7 @@
     ]
    },
    {
-    "title": "🌊 The sea long ago: 4 living things",
+    "title": "🌊 Sea life today: 4 living things",
     "models": [
      {
       "name": "Red Coral",
@@ -137,7 +137,7 @@
  "studio": {
   "kicker": "Studio Day · no headset",
   "title": "Fossil cousins",
-  "look": "Each card shows a <b>fossil</b>. Below it are 4 living things from today. A <b>cousin</b> is a living thing from the same family as the fossil.",
+  "look": "Each card shows a <b>fossil</b>. Below it are 4 living things from today. A <b>cousin</b> is a living thing today that is related to the fossil.",
   "do": "Tap the living cousin, or drag the fossil onto it. Then tap where it lived.",
   "places": {
    "sea": "🌊 In the sea",

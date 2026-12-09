@@ -153,7 +153,7 @@
    ]
   },
   "look": "A <b>creek</b> is a small stream. <b>Litter</b> is trash left on the ground or in the water. Eight things are in this creek. Four live here. Four are litter.",
-  "do": "Tap each piece of litter, or drag it to the bin. Leave the living things where they are.",
+  "do": "Tap each piece of litter, or drag it to the bin. Leave the living things where they are. Then pick the action that helps.",
   "items": [
    {
     "id": "i1",
