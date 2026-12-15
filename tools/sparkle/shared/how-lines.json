@@ -62,5 +62,9 @@
  "how-detective-plant": {
   "page": "Pick 3 cards, one at a time. Tap a clue you see, then pick what it is. Predict where it grows, and watch its home appear.",
   "say": "Pick three cards, one at a time. Tap a clue you see, then pick what it is. Predict where it grows, and watch its home appear."
+ },
+ "how-rebuild-sort": {
+  "page": "Pick one you solved. Pick the group it belongs in, then tap the other ones that belong in the same group.",
+  "say": "Pick one you solved. Pick the group it belongs in, then tap the other ones that belong in the same group."
  }
 }

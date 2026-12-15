@@ -18,5 +18,9 @@
  "how-32-01-partc": {
   "page": "Draw a simple ecosystem scene from the park you picked. Show at least four organisms in their habitat. Label each organism, and draw one arrow showing how one thing connects to another (like wolf → elk).",
   "say": "Draw a simple ecosystem scene from the park you picked. Show at least four organisms in their habitat. Label each organism, and draw one arrow showing how one thing connects to another (like wolf → elk)."
+ },
+ "how-32-01-parta": {
+  "page": "Read each one. Pick the best answer.",
+  "say": "Read each one. Pick the best answer."
  }
 }

@@ -11,3 +11,6 @@
 *.zip binary
 *.mp4 binary
 *.mp3 binary
+
+# lesson pages are built by tools/sparkle (LF); keep LF in the working tree so kit_guard matches
+lesson-*.html text eol=lf

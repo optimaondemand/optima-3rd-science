@@ -18,5 +18,9 @@
  "how-26-02-partc": {
   "page": "Draw a bar graph of the four hatchling masses from Part A. Label the bottom with A, B, C, and D, and the side with grams. Give your graph a title.",
   "say": "Draw a bar graph of the four hatchling masses from Part A. Label the bottom with A, B, C, and D, and the side with grams. Give your graph a title."
+ },
+ "how-26-02-parta": {
+  "page": "Read each one. Build the graph, then pick the best answer.",
+  "say": "Read each one. Build the graph, then pick the best answer."
  }
 }
