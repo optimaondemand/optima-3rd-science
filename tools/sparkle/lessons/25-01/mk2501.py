@@ -208,7 +208,7 @@ wall = {
 wow = {"kicker": "🎬 Director's cut", "title": "The bison came back",
   "img": "wow", "alt": "A herd of bison grazing in a green valley with fog drifting over the dark forest behind them",
   "caption": "A bison herd on a foggy morning · Lamar Valley, Yellowstone National Park",
-  "html": "<p style=\"margin:0 0 8px\">Millions of bison once roamed North America. Hunters killed so many that by the early 1900s, only about two dozen wild bison were left in Yellowstone.</p><p style=\"margin:0\">The park protected them and brought in more. Today thousands of bison roam Yellowstone. They're the only place in the United States where wild bison have lived since prehistoric times.</p>",
+  "html": "<p style=\"margin:0 0 8px\">Millions of bison once roamed North America. Hunters killed so many that by the early 1900s, only about two dozen wild bison were left in Yellowstone.</p><p style=\"margin:0\">The park protected them and brought in more. Today thousands of bison roam Yellowstone. It's the only place in the United States where wild bison have lived since prehistoric times.</p>",
   "inset": "inset", "insetCap": "Bison grazing in Lamar Valley, Yellowstone."}
 
 keyIdea = "Protecting land protects the whole ecosystem: the soil, water, plants, and animals that all depend on each other. Places with high biodiversity are steadier, so when people protect wild land, they help many species at once. Human choices can harm wild habitats, and human choices can protect them."

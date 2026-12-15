@@ -217,7 +217,7 @@ wall = {
 wow = {"kicker": "🎬 Director's cut", "title": "Alligators and Crocodiles, Side by Side",
   "img": "wow", "alt": "A big gray crocodile resting on a muddy bank among mangrove roots",
   "caption": "An American crocodile near Flamingo, Everglades National Park",
-  "html": "<p style=\"margin:0 0 8px\">The Everglades is the only place in the world where alligators and crocodiles live side by side.</p><p style=\"margin:0\">Alligators like fresh water. Crocodiles like the salty edges of the coast. The Everglades has both, so it has both!</p>",
+  "html": "<p style=\"margin:0 0 8px\">The Everglades is the only place in the world where alligators and crocodiles live side by side.</p><p style=\"margin:0\">Alligators like fresh water. Crocodiles like the salty edges of the coast. The Everglades has both kinds of water, so it has both animals!</p>",
   "inset": "inset", "insetCap": "An American alligator swimming · Everglades National Park."}
 
 keyIdea = "Whether an animal survives in the Everglades depends on how well it fits the warm, wet, flat habitat. Animals that need dry ground or freezing cold struggle, while animals adapted to shallow water thrive. The water rises in the wet season and shrinks in the dry season, and animals change what they do. The same water soaks up storm rain like a giant sponge, slowing floods."
