@@ -14,3 +14,4 @@
 
 # lesson pages are built by tools/sparkle (LF); keep LF in the working tree so kit_guard matches
 lesson-*.html text eol=lf
+assets/tab-quiet.js text eol=lf
