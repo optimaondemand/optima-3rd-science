@@ -236,7 +236,7 @@ def card(id_, img, alt, clues, org, orgShort, orgMiss, q, envAns, envMiss, envIm
 
 det = {
   "look": "Five real Florida places where living things depend on each other. Each card shows one. Under the cards is an evidence chart, a table that holds what you figure out.",
-  "do": "Pick 3 cards, one at a time. Tap something you see, then name what it connects to. Predict what happens if it changes, and see the evidence.",
+  "do": "Pick three cards, one at a time. Tap what you see and name what it connects to. Predict what happens if it changes.",
   "noun": "Card", "need": 3, "inferQ": "What does it connect to?", "inferDone": "It connects to", "chartSo": "and if it changed,",
   "predict": {"q": "What would happen if it changed?", "options": PRED},
   "kicker": "What really happened", "enough": "You already solved 3 connection files. Nice work, ecologist!",
@@ -303,7 +303,11 @@ rebuild = {"title": "Use your evidence to sort the actions", "missPrefix": "Hmm.
     {"name": "🌉 Raise a road into a bridge", "img": "d2", "env": "help", "miss": "Bridges let water flow into the marsh."},
     {"name": "🚜 Drain a marsh", "img": "e2", "env": "harm", "miss": "Fish, plants, and birds need the marsh's water."},
     {"name": "🐊 Protect alligators", "img": "d1", "env": "help", "miss": "Gator holes keep water for many animals in the dry season."}
-  ]}
+  ],
+  "words": {"do": "Pick one you solved. Pick the group it belongs in, then tap the other ones that belong in the same group.",
+            "cap": "{card}: {org}. Which group does it belong in?", "pickPlace": "Pick the group it belongs in.",
+            "pickItems": "Tap each one that belongs in this group too.", "why": "What evidence made you choose this group?",
+            "done": "🗂️ Sorted with your evidence."}}
 
 quiz = [
   {"q": "What does it mean when scientists say living things in an ecosystem are \"interdependent\"?", "options": [
@@ -341,7 +345,7 @@ assign = {
     "prompts": [["What do you think?", "Start with: \"I think that if water levels kept dropping, the Everglades would…\""],
                 ["What did you learn that supports your thinking?", "Start with: \"I know this because the lesson showed that…\""],
                 ["Why does that make sense?", "Start with: \"This makes sense because when one part of an ecosystem changes…\""]]},
-  "partC": {"do": "Draw a Connection Web for any real ecosystem you choose. Show at least 5 living or nonliving things. Connect them with arrows, and write on each arrow what the connection is (like sun → sawgrass: gives light).",
+  "partC": {"do": "Draw a Connection Web for an ecosystem you choose: five living or nonliving things, joined by arrows. Label each arrow, like sun to sawgrass: gives light.",
             "labels": ["My 5 things, and what one of my arrows means", "Where people fit: does their arrow point toward the ecosystem, away from it, or both?"]},
   "checklist": [
     {"k": "det", "t": "My evidence chart has 3 connection files and my explanation.", "req": {"det": 3, "text": {"in-det": 15}}},
@@ -396,9 +400,9 @@ how = {
   "how-33-01-compare": {"page": "Put the sun under one marsh and the rain under the other: drag them, or tap one, then a marsh. Press Start the dry season. Then swap.",
                         "say": "Put the sun under one marsh and the rain under the other: drag them, or tap one, then a marsh. Press Start the dry season. Then swap."},
   "how-33-01-wall": {"page": wall["do"], "say": wall["do"]},
-  "how-33-01-det": {"page": det["do"], "say": "Pick three cards, one at a time. Tap something you see, then name what it connects to. Predict what happens if it changes, and see the evidence."},
+  "how-33-01-det": {"page": det["do"], "say": det["do"]},
   "how-33-01-parta": {"page": assign["partA"]["do"], "say": assign["partA"]["do"]},
-  "how-33-01-partc": {"page": assign["partC"]["do"], "say": "Draw a Connection Web for any real ecosystem you choose. Show at least five living or nonliving things. Connect them with arrows, and write on each arrow what the connection is, like sun to sawgrass: gives light."}
+  "how-33-01-partc": {"page": assign["partC"]["do"], "say": assign["partC"]["do"]}
 }
 json.dump(how, open(f'{D}/how-lines.json', 'w'), indent=1, ensure_ascii=False)
 

@@ -1,0 +1,2007 @@
+{
+ "lessons": {
+  "25-01": {
+   "clips": [
+    [
+     "opti-1",
+     "In 1872, an artist painted a wild canyon in Yellowstone."
+    ],
+    [
+     "opti-2",
+     "That year, Yellowstone became the world's first national park."
+    ],
+    [
+     "opti-3",
+     "Bison had almost disappeared. Inside the park, they were safe."
+    ],
+    [
+     "opti-4",
+     "A whole park? Just for nature?"
+    ],
+    [
+     "opti-5",
+     "Far away in Florida, a spoonbill flies over the Everglades."
+    ],
+    [
+     "opti-6",
+     "Zoom out. It lives in a river of grass, up to 60 miles wide."
+    ],
+    [
+     "opti-7",
+     "So why do people work so hard to protect wild places like this?"
+    ],
+    [
+     "25-01-welcome",
+     "Our film starts with a painting from 1872 and ends in a river of grass. First, inspect some striped shells."
+    ],
+    [
+     "25-01-lesson",
+     "Today you're a park scientist. Watch a gator save the day, test two food webs, then dive down a reef."
+    ],
+    [
+     "25-01-assign",
+     "Time to show what you learned. Sort some actions, then tell us whether wild land is worth protecting."
+    ],
+    [
+     "how-25-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the shells, then tap three things you notice."
+    ],
+    [
+     "how-25-01-compare",
+     "Put the scissors under one tray and the fence under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-25-01-det",
+     "Pick three parks, one at a time. Tap a clue, then pick its habitat. Predict a living thing you'll find, and watch it appear."
+    ],
+    [
+     "how-25-01-partc",
+     "Draw a national park scene with at least two zones, like a marsh and a forest. Label a living thing in one zone, and one action that protects it."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-protected-land",
+     "protected land"
+    ],
+    [
+     "word-biodiversity",
+     "biodiversity"
+    ],
+    [
+     "word-preserve",
+     "preserve"
+    ]
+   ],
+   "word_take": "Protected land. Biodiversity. Preserve.",
+   "cost": 1237,
+   "budget": 1500
+  },
+  "25-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Morning in the Everglades. Something hides in the grass."
+    ],
+    [
+     "opti-2",
+     "Look closer. Can you find what's hiding here?"
+    ],
+    [
+     "opti-3",
+     "A python? In Florida?"
+    ],
+    [
+     "opti-4",
+     "Pythons don't belong here. Scientists set cameras."
+    ],
+    [
+     "opti-5",
+     "Pythons climb, swim, and hide, and they eat native animals."
+    ],
+    [
+     "opti-6",
+     "With evidence, people write plans to protect animals like this rabbit."
+    ],
+    [
+     "opti-7",
+     "How do you choose a plan to save a park, and prove it will work?"
+    ],
+    [
+     "25-02-welcome",
+     "Our film starts in a quiet marsh, with something hiding in the grass. First, inspect a strange specimen from the Everglades."
+    ],
+    [
+     "25-02-lesson",
+     "Today you're a park scientist. Build a proposal, test two trails, then watch a river come back."
+    ],
+    [
+     "25-02-assign",
+     "Time to write your own proposal. Name the threat, show your evidence, and tell us how you'll know it worked."
+    ],
+    [
+     "how-25-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the specimen, then tap three things you notice."
+    ],
+    [
+     "how-25-02-compare",
+     "Put the boots under one tray and the water under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-25-02-det",
+     "Pick three threats, one at a time. Tap a clue, then name the threat. Predict a solution that fits, and watch it at work."
+    ],
+    [
+     "how-25-02-partc",
+     "Draw your solution in action in the park. Label the threat it stops, and one thing you will count or measure to check it."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-threat",
+     "threat"
+    ],
+    [
+     "word-proposal",
+     "proposal"
+    ],
+    [
+     "word-criteria",
+     "criteria"
+    ]
+   ],
+   "word_take": "Threat. Proposal. Criteria.",
+   "cost": 1187,
+   "budget": 1500
+  },
+  "26-01": {
+   "clips": [
+    [
+     "opti-1",
+     "Long ago, ships and armies fought over this little Florida town."
+    ],
+    [
+     "opti-2",
+     "Spain built a stone fort to guard it."
+    ],
+    [
+     "opti-3",
+     "Look closer. The walls are made of shells."
+    ],
+    [
+     "opti-4",
+     "Cannonballs? Sank in?"
+    ],
+    [
+     "opti-5",
+     "In 1740, enemy cannons fired at the fort for 27 days."
+    ],
+    [
+     "opti-6",
+     "The cannonballs bounced off, or sank into the soft shell rock."
+    ],
+    [
+     "opti-7",
+     "More than 300 years later, the walls still stand."
+    ],
+    [
+     "opti-8",
+     "How do scientists describe and compare different kinds of matter?"
+    ],
+    [
+     "26-01-welcome",
+     "Our film starts at an old Florida fort with a secret in its walls. First, inspect a strange rock from the coast."
+    ],
+    [
+     "26-01-lesson",
+     "Today you're a materials scientist. Turn shells into stone, test two rocks, then climb a hardness ladder."
+    ],
+    [
+     "26-01-assign",
+     "Time to show what you learned. Pick some properties, then tell us how you'd tell two objects apart."
+    ],
+    [
+     "how-26-01-compare",
+     "Put the marble under one tray and the water under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-26-01-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the mineral shows."
+    ],
+    [
+     "how-26-01-det",
+     "Pick three materials, one at a time. Tap a clue, then name its key property. Predict a job that fits, and watch it at work."
+    ],
+    [
+     "how-26-01-partc",
+     "Draw two objects side by side. Label one property they share and one property that is different."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-matter",
+     "matter"
+    ],
+    [
+     "word-property",
+     "property"
+    ],
+    [
+     "word-mass",
+     "mass"
+    ],
+    [
+     "word-volume",
+     "volume"
+    ],
+    [
+     "word-texture",
+     "texture"
+    ],
+    [
+     "word-hardness",
+     "hardness"
+    ]
+   ],
+   "word_take": "Matter. Property. Mass. Volume. Texture. Hardness.",
+   "cost": 1227,
+   "budget": 1500
+  },
+  "26-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Night on a Florida beach. Something big crawls out of the sea."
+    ],
+    [
+     "opti-2",
+     "A loggerhead sea turtle lays about 100 eggs, then heads back to sea."
+    ],
+    [
+     "opti-3",
+     "For about two months, the warm sand keeps the eggs cozy."
+    ],
+    [
+     "opti-4",
+     "Too hot? All girls?"
+    ],
+    [
+     "opti-5",
+     "The sand's temperature decides if the hatchlings are boys or girls."
+    ],
+    [
+     "opti-6",
+     "So scientists measure. They take temperatures and weigh hatchlings."
+    ],
+    [
+     "opti-7",
+     "Measuring tells us what our eyes can't."
+    ],
+    [
+     "opti-8",
+     "How can you measure and compare the properties of different objects?"
+    ],
+    [
+     "26-02-welcome",
+     "Our film starts on a Florida beach at night, where scientists guard a nest. First, inspect an old machine with two bowls."
+    ],
+    [
+     "26-02-lesson",
+     "Today you're a field scientist. Follow a turtle nest, test two balls, then climb a temperature ladder."
+    ],
+    [
+     "26-02-assign",
+     "Time to show what you learned. Build a bar graph, then tell us why tools beat guessing."
+    ],
+    [
+     "how-26-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the machine, then tap 3 things you notice."
+    ],
+    [
+     "how-26-02-compare",
+     "Put the ruler under one tray and the balance under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-26-02-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-26-02-det",
+     "Pick three files, one at a time. Tap a clue, then name the property being measured. Predict the tool, and watch it at work."
+    ],
+    [
+     "how-26-02-partc",
+     "Draw a bar graph of the four hatchling masses from Part A. Label the bottom with A, B, C, and D, and the side with grams. Give your graph a title."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-data",
+     "assets/sparkle/g3sci-17-02/audio-word-data.mp3",
+     4
+    ]
+   ],
+   "words": [
+    [
+     "word-measurement",
+     "measurement"
+    ],
+    [
+     "word-mass",
+     "mass"
+    ],
+    [
+     "word-volume",
+     "volume"
+    ],
+    [
+     "word-temperature",
+     "temperature"
+    ],
+    [
+     "word-bar-graph",
+     "bar graph"
+    ]
+   ],
+   "word_take": "Measurement. Mass. Volume. Temperature. Bar graph.",
+   "cost": 1419,
+   "budget": 1500
+  },
+  "27-01": {
+   "clips": [
+    [
+     "opti-1",
+     "Pensacola Beach, Florida. It looks like snow, but it's soft white sand."
+    ],
+    [
+     "opti-2",
+     "Then, on January 21, 2025, real snow fell in Florida!"
+    ],
+    [
+     "opti-3",
+     "Snow? In Florida?"
+    ],
+    [
+     "opti-4",
+     "High in freezing clouds, water turned into snow. Fields turned white."
+    ],
+    [
+     "opti-5",
+     "That night, the air stayed below freezing."
+    ],
+    [
+     "opti-6",
+     "Then the Sun came out."
+    ],
+    [
+     "opti-7",
+     "Sunlight warmed the snow, and it melted into water."
+    ],
+    [
+     "opti-8",
+     "Soon even the puddles were gone. Where did the water go?"
+    ],
+    [
+     "opti-9",
+     "What happens to matter when it gets hotter or colder?"
+    ],
+    [
+     "27-01-welcome",
+     "Our film starts on a snowy day in Florida. First, inspect a tiny frozen mystery from long ago."
+    ],
+    [
+     "27-01-lesson",
+     "Today you're a matter scientist. Follow an ice cube, test heat and cold, then climb down a sky ladder."
+    ],
+    [
+     "27-01-assign",
+     "Time to show what you learned. Name each change, then draw water's whole cycle."
+    ],
+    [
+     "how-27-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the star, then tap 3 things you notice."
+    ],
+    [
+     "how-27-01-compare",
+     "Put the sun lamp under one tray and the freezer pack under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-27-01-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-27-01-det",
+     "Pick three files, one at a time. Tap a clue, then name the change. Predict if heat was added or taken away, and watch the place appear."
+    ],
+    [
+     "how-27-01-partc",
+     "Draw the full state-change cycle for water. Show solid, liquid, and gas with arrows between them. Label each arrow: melting, freezing, evaporation, or condensation. Use color to show hot and cold."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-solid",
+     "solid"
+    ],
+    [
+     "word-liquid",
+     "liquid"
+    ],
+    [
+     "word-gas",
+     "gas"
+    ],
+    [
+     "word-melting",
+     "melting"
+    ],
+    [
+     "word-freezing",
+     "freezing"
+    ],
+    [
+     "word-evaporation",
+     "evaporation"
+    ],
+    [
+     "word-condensation",
+     "condensation"
+    ]
+   ],
+   "word_take": "Solid. Liquid. Gas. Melting. Freezing. Evaporation. Condensation.",
+   "cost": 1454,
+   "budget": 1500
+  },
+  "27-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Listen. Something is bubbling."
+    ],
+    [
+     "opti-2",
+     "Dawn in the Everglades. A soft white mist floats over the grass."
+    ],
+    [
+     "opti-3",
+     "At Lake Woodruff, mist curls up off the water."
+    ],
+    [
+     "opti-4",
+     "Cold air, and a white cloud sits on the lake."
+    ],
+    [
+     "opti-5",
+     "Sunny and warm? The cloud is gone."
+    ],
+    [
+     "opti-6",
+     "In winter, manatees crowd into Blue Spring. Its water stays warm all year."
+    ],
+    [
+     "opti-7",
+     "On cold mornings, mist rises off the spring, like steam from a pot."
+    ],
+    [
+     "opti-8",
+     "Steam? From a Florida spring?"
+    ],
+    [
+     "opti-9",
+     "What happens to water when you heat it up or cool it down?"
+    ],
+    [
+     "27-02-welcome",
+     "Our film starts on a misty Florida morning. First, inspect a cold cup with a secret on the outside."
+    ],
+    [
+     "27-02-lesson",
+     "Today you're a water scientist. Heat a pot, test two drinks, then climb down a steam tower."
+    ],
+    [
+     "27-02-assign",
+     "Time to show your data. Fill in the table, then draw your Pot Lab comic."
+    ],
+    [
+     "how-27-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the cup, then tap three things you notice."
+    ],
+    [
+     "how-27-02-compare",
+     "Put the lid on one specimen and the paper towel on the other: drag them, or tap one, then a specimen. Press Run the test. Then swap."
+    ],
+    [
+     "how-27-02-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-27-02-det",
+     "Pick three files, one at a time. Tap a clue, then name the change. Predict if it was warming up or cooling down, and watch the place appear."
+    ],
+    [
+     "how-27-02-partc",
+     "Draw a comic strip with four panels showing the Pot Lab: ice, melted water, boiling water with steam, and drops on a cool lid. In each panel, draw the water and label its state: solid, liquid, gas, liquid again."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-observation",
+     "assets/sparkle/g3sci-20-02/audio-word-observation.mp3",
+     11
+    ],
+    [
+     "word-data",
+     "assets/sparkle/g3sci-17-02/audio-word-data.mp3",
+     4
+    ]
+   ],
+   "words": [
+    [
+     "word-temperature",
+     "temperature"
+    ],
+    [
+     "word-heat-energy",
+     "heat energy"
+    ],
+    [
+     "word-boiling",
+     "boiling"
+    ],
+    [
+     "word-water-vapor",
+     "water vapor"
+    ],
+    [
+     "word-condensation",
+     "condensation"
+    ]
+   ],
+   "word_take": "Temperature. Heat energy. Boiling. Water vapor. Condensation.",
+   "cost": 1469,
+   "budget": 1500
+  },
+  "28-01": {
+   "clips": [
+    [
+     "opti-1",
+     "Listen. A storm is coming."
+    ],
+    [
+     "opti-2",
+     "Florida gets more lightning than any other state."
+    ],
+    [
+     "opti-3",
+     "Each bolt is a giant spark of electrical energy."
+    ],
+    [
+     "opti-4",
+     "In a flash, it heats the air to 50,000 °F."
+    ],
+    [
+     "opti-5",
+     "Hotter than the Sun's surface?"
+    ],
+    [
+     "opti-6",
+     "The hot air bursts outward. Boom! That's thunder."
+    ],
+    [
+     "opti-7",
+     "By morning, our closest star rises."
+    ],
+    [
+     "opti-8",
+     "How does energy cause things to change and move?"
+    ],
+    [
+     "28-01-welcome",
+     "Our film starts in a Florida thunderstorm. First, inspect a strange tube of glass found in the sand."
+    ],
+    [
+     "28-01-lesson",
+     "Today you're an energy scientist. Follow a lightning bolt, test two glowing things, then ride up to the stars."
+    ],
+    [
+     "28-01-assign",
+     "Time to show what you learned. Match each energy, then draw energy at work in your own home."
+    ],
+    [
+     "how-28-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the tube, then tap three things you notice."
+    ],
+    [
+     "how-28-01-compare",
+     "Put the thermometer under one tray and the dark box under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-28-01-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-28-01-det",
+     "Pick three files, one at a time. Tap a clue, then name the energy that comes out. Predict the energy that goes in, and watch the place appear."
+    ],
+    [
+     "how-28-01-partc",
+     "Draw a scene from your home or school that shows at least three forms of energy in action. Label each form of energy and draw arrows showing any energy changes."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-energy",
+     "assets/sparkle/g3sci-19-01/audio-word-energy.mp3",
+     6
+    ]
+   ],
+   "words": [
+    [
+     "word-light-energy",
+     "light energy"
+    ],
+    [
+     "word-heat-energy",
+     "heat energy"
+    ],
+    [
+     "word-sound-energy",
+     "sound energy"
+    ],
+    [
+     "word-motion-energy",
+     "motion energy"
+    ],
+    [
+     "word-electrical-energy",
+     "electrical energy"
+    ]
+   ],
+   "word_take": "Light energy. Heat energy. Sound energy. Motion energy. Electrical energy.",
+   "cost": 1357,
+   "budget": 1500
+  },
+  "28-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Sunbeams shine down over the Gulf."
+    ],
+    [
+     "opti-2",
+     "Every beam is a straight line."
+    ],
+    [
+     "opti-3",
+     "Something looks strange at this Florida lake…"
+    ],
+    [
+     "opti-4",
+     "Flip it over! It was the trees' reflection in still water."
+    ],
+    [
+     "opti-5",
+     "A dark road soaks up sunlight and gets hot."
+    ],
+    [
+     "opti-6",
+     "Rubbing makes heat too. These race car brakes glow!"
+    ],
+    [
+     "opti-7",
+     "White walls bounce sunlight away."
+    ],
+    [
+     "opti-8",
+     "How do light and heat energy interact with different materials?"
+    ],
+    [
+     "28-02-welcome",
+     "Our film starts with sunbeams over the Gulf. First, inspect a giant glass object from a Florida museum."
+    ],
+    [
+     "28-02-lesson",
+     "Today you're a light scientist. Follow a sunbeam, test two shirts, then trace one beam through four materials."
+    ],
+    [
+     "28-02-assign",
+     "Time to show what you learned. Fill in the light chart, then draw where the light goes."
+    ],
+    [
+     "how-28-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the glass, then tap three things you notice."
+    ],
+    [
+     "how-28-02-compare",
+     "Put the flashlight under one tray and the sunshine under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-28-02-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-28-02-det",
+     "Pick three files, one at a time. Tap a clue, then name what is happening. Predict if it gets hotter or stays cooler, and watch the place appear."
+    ],
+    [
+     "how-28-02-partc",
+     "Draw a diagram showing a flashlight shining on three different surfaces: a mirror, white paper, and black paper. Use arrows to show where the light goes for each surface. Label whether each surface mainly reflects or absorbs the light."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-light-travels-straight",
+     "light travels straight"
+    ],
+    [
+     "word-reflection",
+     "reflection"
+    ],
+    [
+     "word-absorption",
+     "absorption"
+    ],
+    [
+     "word-refraction",
+     "refraction"
+    ],
+    [
+     "word-friction",
+     "friction"
+    ],
+    [
+     "word-heat-transfer",
+     "heat transfer"
+    ],
+    [
+     "word-surface",
+     "surface"
+    ]
+   ],
+   "word_take": "Light travels straight. Reflection. Absorption. Refraction. Friction. Heat transfer. Surface.",
+   "cost": 1481,
+   "budget": 1500
+  },
+  "29-01": {
+   "clips": [
+    [
+     "opti-1",
+     "South Florida. A sea of grass, as far as you can see."
+    ],
+    [
+     "opti-2",
+     "But look closer. Under the grass, there's water."
+    ],
+    [
+     "opti-3",
+     "A river? Of grass?"
+    ],
+    [
+     "opti-4",
+     "The water flows south, slowly, only inches deep."
+    ],
+    [
+     "opti-5",
+     "Spoonbills sweep the shallow water for food."
+    ],
+    [
+     "opti-6",
+     "Alligators wait in the warm water."
+    ],
+    [
+     "opti-7",
+     "Why can some animals thrive in the Everglades while others cannot survive there at all?"
+    ],
+    [
+     "29-01-welcome",
+     "Our film starts in a sea of grass in South Florida. First, inspect a golden plant that grows there by the millions."
+    ],
+    [
+     "29-01-lesson",
+     "Today you're a wetland scientist. Follow one year in the Everglades, test which homes fit which bodies, then walk the Glades to the sea."
+    ],
+    [
+     "29-01-assign",
+     "Time to show what you learned. Sort the animals, then draw one that fits right in."
+    ],
+    [
+     "how-29-01-compare",
+     "Put the warm water under one tray and the sea ice under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-29-01-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-29-01-det",
+     "Pick three cards, one at a time. Tap a clue, then name what the animal needs. Predict how well it survives in the Everglades, and watch its home appear."
+    ],
+    [
+     "how-29-01-partc",
+     "Draw one animal that survives well in the Everglades, in its Everglades home. Show the water and plants around it. Then write two labels."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-habitat",
+     "assets/sparkle/g3sci-22-01/audio-word-habitat.mp3",
+     7
+    ],
+    [
+     "word-ecosystem",
+     "assets/sparkle/g3sci-22-01/audio-word-ecosystem.mp3",
+     9
+    ]
+   ],
+   "words": [
+    [
+     "word-wetland",
+     "wetland"
+    ],
+    [
+     "word-sawgrass",
+     "sawgrass"
+    ],
+    [
+     "word-water-flow",
+     "water flow"
+    ],
+    [
+     "word-adapted",
+     "adapted"
+    ],
+    [
+     "word-season",
+     "season"
+    ]
+   ],
+   "word_take": "Wetland. Sawgrass. Water flow. Adapted. Season.",
+   "cost": 1254,
+   "budget": 1500
+  },
+  "29-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Long ago, signs asked people to protect one rare Florida bird."
+    ],
+    [
+     "opti-2",
+     "The snail kite eats almost nothing but apple snails."
+    ],
+    [
+     "opti-3",
+     "And the snails? Look under the water."
+    ],
+    [
+     "opti-4",
+     "They eat this brown mat, called periphyton."
+    ],
+    [
+     "opti-5",
+     "Anhingas spear fish. Alligators eat fish, turtles, and birds."
+    ],
+    [
+     "opti-6",
+     "Every living thing here is connected."
+    ],
+    [
+     "opti-7",
+     "If one animal disappeared from the Everglades, what would happen to everything else?"
+    ],
+    [
+     "29-02-welcome",
+     "Our film starts with a rare Florida bird and its favorite food. First, inspect a strange brown mat from the marsh."
+    ],
+    [
+     "29-02-lesson",
+     "Today you're an ecologist. Follow the Sun's energy to a snail kite, test which one makes its own food, then climb down the Energy Tower."
+    ],
+    [
+     "29-02-assign",
+     "Time to show what you learned. Sort the living things, then draw your own Everglades food web."
+    ],
+    [
+     "how-29-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the mat, then tap three things you notice."
+    ],
+    [
+     "how-29-02-compare",
+     "Put the sun lamp under one tray and the dish of algae under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-29-02-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-29-02-det",
+     "Pick three cards, one at a time. Tap a clue, then name its role. Predict what happens if it disappears, and watch the real place appear."
+    ],
+    [
+     "how-29-02-partc",
+     "Draw a food web of the Everglades. Include at least 5 organisms and 6 arrows. Label each organism, and point each arrow the way the energy flows. Add a title."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-food-web",
+     "food web"
+    ],
+    [
+     "word-producer",
+     "producer"
+    ],
+    [
+     "word-consumer",
+     "consumer"
+    ],
+    [
+     "word-predator",
+     "predator"
+    ],
+    [
+     "word-prey",
+     "prey"
+    ],
+    [
+     "word-decomposer",
+     "decomposer"
+    ],
+    [
+     "word-periphyton",
+     "periphyton"
+    ]
+   ],
+   "word_take": "Food web. Producer. Consumer. Predator. Prey. Decomposer. Periphyton.",
+   "cost": 1436,
+   "budget": 1500
+  },
+  "30-01": {
+   "clips": [
+    [
+     "opti-1",
+     "A dark, still swamp. Something is watching."
+    ],
+    [
+     "opti-2",
+     "An alligator's eyes and nose sit right on top of its head."
+    ],
+    [
+     "opti-3",
+     "On pale sand, a scrub lizard nearly disappears."
+    ],
+    [
+     "opti-4",
+     "A panther kitten is born with spots. They fade as it grows."
+    ],
+    [
+     "opti-5",
+     "How do Florida animals survive in such a wild, watery world?"
+    ],
+    [
+     "30-01-welcome",
+     "Our film starts in a dark Florida swamp where something is watching. First, inspect a mysterious skull."
+    ],
+    [
+     "30-01-lesson",
+     "Today you're a biologist. Follow manatees through winter, test which animal hides where, then open the Classification Cabinet."
+    ],
+    [
+     "30-01-assign",
+     "Time to show what you learned. Match the adaptations, then draw a Florida animal in its home."
+    ],
+    [
+     "how-30-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the skull, then tap three things you notice."
+    ],
+    [
+     "how-30-01-compare",
+     "Put the green leaf under one tray and the pale sand under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-30-01-wall",
+     "First, make a prediction. Then brush the glowing step: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-30-01-det",
+     "Pick three cards, one at a time. Tap an adaptation you see, then name its animal group. Predict where it lives, and watch its habitat appear."
+    ],
+    [
+     "how-30-01-partc",
+     "Pick any Florida animal from this lesson. Draw it in its habitat and label two adaptations. For each label, name the feature and how it helps."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-adaptation",
+     "assets/sparkle/g3sci-18-01/audio-word-adaptation.mp3",
+     10
+    ],
+    [
+     "word-habitat",
+     "assets/sparkle/g3sci-22-01/audio-word-habitat.mp3",
+     7
+    ],
+    [
+     "word-trait",
+     "assets/sparkle/g3sci-18-01/audio-word-trait.mp3",
+     5
+    ]
+   ],
+   "words": [
+    [
+     "word-camouflage",
+     "camouflage"
+    ],
+    [
+     "word-predator",
+     "predator"
+    ],
+    [
+     "word-prey",
+     "prey"
+    ],
+    [
+     "word-migrate",
+     "migrate"
+    ]
+   ],
+   "word_take": "Camouflage. Predator. Prey. Migrate.",
+   "cost": 1261,
+   "budget": 1500
+  },
+  "30-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Smoke rises over the Florida scrub."
+    ],
+    [
+     "opti-2",
+     "Fire sweeps through here every few years."
+    ],
+    [
+     "opti-3",
+     "A gopher tortoise heads down its burrow."
+    ],
+    [
+     "opti-4",
+     "The fire passes. The ground turns black."
+    ],
+    [
+     "opti-5",
+     "Soon, new green plants sprout."
+    ],
+    [
+     "opti-6",
+     "Two mice of the same kind. One is pale. One is darker."
+    ],
+    [
+     "opti-7",
+     "Could a small difference between two animals of the same kind change which one survives?"
+    ],
+    [
+     "30-02-welcome",
+     "Our film starts on a fire day in the Florida scrub. First, inspect a mystery animal hiding in its shell."
+    ],
+    [
+     "30-02-lesson",
+     "Today you're a biologist. Follow a tortoise through a fire, run the Owl Test, then dig down Under the Burrow."
+    ],
+    [
+     "30-02-assign",
+     "Time to show what you learned. Name the science ideas, then draw two animals of the same kind with one variation."
+    ],
+    [
+     "how-30-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the animal, then tap three things you notice."
+    ],
+    [
+     "how-30-02-compare",
+     "Put the white sand under one tray and the dark soil under the other: drag them, or tap one, then a tray. Press Run the test. Then swap."
+    ],
+    [
+     "how-30-02-wall",
+     "First, make a prediction. Then brush the glowing stop: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-30-02-det",
+     "Pick three cards, one at a time. Tap the variation you see, then name its animal group. Predict if the variation helps, hurts, or makes no real difference, and see the real place."
+    ],
+    [
+     "how-30-02-partc",
+     "Draw two individuals of the same Florida animal side by side. Show one variation between them, in a body part or a behavior. Label the variation on each one, and say which has the survival advantage."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-variation",
+     "assets/sparkle/g3sci-18-02/audio-word-variation.mp3",
+     9
+    ]
+   ],
+   "words": [
+    [
+     "word-survival-advantage",
+     "survival advantage"
+    ],
+    [
+     "word-population",
+     "population"
+    ],
+    [
+     "word-individual",
+     "individual"
+    ],
+    [
+     "word-characteristic",
+     "characteristic"
+    ],
+    [
+     "word-behavior",
+     "behavior"
+    ]
+   ],
+   "word_take": "Survival advantage. Population. Individual. Characteristic. Behavior.",
+   "cost": 1455,
+   "budget": 1500
+  },
+  "31-01": {
+   "clips": [
+    [
+     "opti-1",
+     "Early morning in the Everglades."
+    ],
+    [
+     "opti-2",
+     "Wading birds hunt in the shallow marsh."
+    ],
+    [
+     "opti-3",
+     "But something new is hiding in the grass."
+    ],
+    [
+     "opti-4",
+     "Where pythons spread, scientists saw far fewer raccoons and rabbits."
+    ],
+    [
+     "opti-5",
+     "Now scientists catch and measure pythons to learn how to stop them."
+    ],
+    [
+     "opti-6",
+     "What is threatening Florida's wild places, and what can people do about it?"
+    ],
+    [
+     "31-01-welcome",
+     "Our film starts on a quiet morning in the Everglades, but something new is hiding there. First, inspect a mystery fish."
+    ],
+    [
+     "31-01-lesson",
+     "Today you're an ecologist. Follow runoff from a farm to a lake, run the Buffer Test, then take a road trip on the Threat Map."
+    ],
+    [
+     "31-01-assign",
+     "Time to show what you learned. Match each threat, then draw a Florida wetland with one threat in it."
+    ],
+    [
+     "how-31-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the fish, then tap three things you notice."
+    ],
+    [
+     "how-31-01-compare",
+     "Put the plant strip on one shore and the bare dirt on the other: drag them, or tap one, then a tray. Press Make it rain. Then swap."
+    ],
+    [
+     "how-31-01-wall",
+     "First, make a prediction. Then brush the glowing stop: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-31-01-det",
+     "Pick three cards, one at a time. Tap the clue that shows the problem, then name the threat. Predict what could help, and see how people are fixing it."
+    ],
+    [
+     "how-31-01-partc",
+     "Draw a Florida wetland ecosystem. Show one threat happening in your drawing. Label at least 4 things: at least one plant, one animal, and the source of the threat."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-ecosystem",
+     "assets/sparkle/g3sci-22-01/audio-word-ecosystem.mp3",
+     9
+    ],
+    [
+     "word-pollution",
+     "assets/sparkle/g3sci-22-01/audio-word-pollution.mp3",
+     9
+    ],
+    [
+     "word-conservation",
+     "assets/sparkle/g3sci-22-01/audio-word-conservation.mp3",
+     12
+    ]
+   ],
+   "words": [
+    [
+     "word-invasive-species",
+     "invasive species"
+    ],
+    [
+     "word-habitat-loss",
+     "habitat loss"
+    ],
+    [
+     "word-runoff",
+     "runoff"
+    ]
+   ],
+   "word_take": "Invasive species. Habitat loss. Runoff.",
+   "cost": 1366,
+   "budget": 1500
+  },
+  "31-02": {
+   "clips": [
+    [
+     "opti-1",
+     "A highway cuts across the Everglades."
+    ],
+    [
+     "opti-2",
+     "Day and night, cars speed across it."
+    ],
+    [
+     "opti-3",
+     "But panthers need to cross to find food and mates."
+    ],
+    [
+     "opti-4",
+     "So engineers built wide tunnels under the road."
+    ],
+    [
+     "opti-5",
+     "Hidden cameras help check if the design works."
+    ],
+    [
+     "opti-6",
+     "If you were an engineer hired to fix one of Florida's habitat problems, what would you build, and how would you know if it worked?"
+    ],
+    [
+     "31-02-welcome",
+     "Our film starts on a highway that cuts right through panther country. First, inspect a mystery branch."
+    ],
+    [
+     "31-02-lesson",
+     "Today you're an engineer. Watch the design process, run the Tunnel Test, then visit four real Florida fixes."
+    ],
+    [
+     "31-02-assign",
+     "Time to show what you learned. Pick a challenge, then sketch and label your own design."
+    ],
+    [
+     "how-31-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the branch, then tap three things you notice."
+    ],
+    [
+     "how-31-02-compare",
+     "Put the panther at one crossing and the turtle at the other: drag them, or tap one, then a tray. Press Send them through. Then swap."
+    ],
+    [
+     "how-31-02-wall",
+     "First, make a prediction. Then brush the glowing stop: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-31-02-det",
+     "Pick three cards, one at a time. Tap the fact that is a constraint, a limit, then name what the design must do. Predict how it turned out, and see the evidence."
+    ],
+    [
+     "how-31-02-partc",
+     "Draw your design for the challenge you picked in Part B. Label at least 5 parts: the threat, your solution, at least one native plant or animal that benefits, and two more parts of your design."
+    ]
+   ],
+   "copies": [],
+   "reuse": [],
+   "words": [
+    [
+     "word-criteria",
+     "criteria"
+    ],
+    [
+     "word-constraint",
+     "constraint"
+    ],
+    [
+     "word-prototype",
+     "prototype"
+    ],
+    [
+     "word-habitat-corridor",
+     "habitat corridor"
+    ],
+    [
+     "word-restoration",
+     "restoration"
+    ],
+    [
+     "word-engineer",
+     "engineer"
+    ]
+   ],
+   "word_take": "Criteria. Constraint. Prototype. Habitat corridor. Restoration. Engineer.",
+   "cost": 1420,
+   "budget": 1500
+  },
+  "32-01": {
+   "clips": [
+    [
+     "opti-1",
+     "Long ago, posters invited people to see America's national parks."
+    ],
+    [
+     "opti-2",
+     "In 1947, the Everglades became a national park."
+    ],
+    [
+     "opti-3",
+     "Yellowstone was the very first, back in 1872."
+    ],
+    [
+     "opti-4",
+     "Each park has its own weather, land, and living things."
+    ],
+    [
+     "opti-5",
+     "Scientists study each park, then share what they find."
+    ],
+    [
+     "opti-6",
+     "How do scientists figure out which organisms belong in a habitat, and why does protecting that habitat matter?"
+    ],
+    [
+     "32-01-welcome",
+     "Our film starts with old national park posters and stamps. First, inspect a small mystery cone."
+    ],
+    [
+     "32-01-lesson",
+     "Today you're an ecologist. Watch wolves come home, run the Winter Test, then stamp your Park Passport."
+    ],
+    [
+     "32-01-assign",
+     "Time to show what you learned. Pick a park, then draw its ecosystem with one connection arrow."
+    ],
+    [
+     "how-32-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the cone, then tap three things you notice."
+    ],
+    [
+     "how-32-01-compare",
+     "Put the deep snow under one tray and the lower valley under the other: drag them, or tap one, then a tray. Press Start winter. Then swap."
+    ],
+    [
+     "how-32-01-wall",
+     "First, make a prediction. Then brush the glowing stamp: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-32-01-det",
+     "Pick three cards, one at a time. Tap a feature that helps it survive, then name its home park. Predict if it could survive in a different park, and see the evidence."
+    ],
+    [
+     "how-32-01-partc",
+     "Draw a simple ecosystem scene from the park you picked. Show at least four organisms in their habitat. Label each organism, and draw one arrow showing how one thing connects to another (like wolf → elk)."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-ecosystem",
+     "assets/sparkle/g3sci-22-01/audio-word-ecosystem.mp3",
+     9
+    ],
+    [
+     "word-habitat",
+     "assets/sparkle/g3sci-22-01/audio-word-habitat.mp3",
+     7
+    ],
+    [
+     "word-organism",
+     "assets/sparkle/g3sci-17-01/audio-word-organism.mp3",
+     8
+    ],
+    [
+     "word-survive",
+     "assets/sparkle/g3sci-18-02/audio-word-survive.mp3",
+     7
+    ],
+    [
+     "word-conservation",
+     "assets/sparkle/g3sci-22-01/audio-word-conservation.mp3",
+     12
+    ]
+   ],
+   "words": [
+    [
+     "word-environmental-conditions",
+     "environmental conditions"
+    ]
+   ],
+   "word_take": "Environmental conditions.",
+   "cost": 1415,
+   "budget": 1500
+  },
+  "32-02": {
+   "clips": [
+    [
+     "opti-1",
+     "Long ago, parks began sending rangers to teach visitors about nature."
+    ],
+    [
+     "opti-2",
+     "In 1920, scientists started free nature walks in Yosemite."
+    ],
+    [
+     "opti-3",
+     "Today, exhibits use real photos, models, and just a few words."
+    ],
+    [
+     "opti-4",
+     "Rangers give short talks, so visitors can understand in minutes."
+    ],
+    [
+     "opti-5",
+     "Every sign, talk, and slide starts with real evidence."
+    ],
+    [
+     "opti-6",
+     "How do you turn scientific research into something other people can actually understand?"
+    ],
+    [
+     "32-02-welcome",
+     "Our film starts with park rangers from 100 years ago. First, inspect a mystery made of glass."
+    ],
+    [
+     "32-02-lesson",
+     "Today you're a science communicator. Follow park science to visitors, run the Visitor Test, then hunt for the criteria."
+    ],
+    [
+     "32-02-assign",
+     "Time to build! Plan in Part A, then make your real slides in the Park Slide Studio and present them."
+    ],
+    [
+     "how-32-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the slide, then tap three things you notice."
+    ],
+    [
+     "how-32-02-compare",
+     "Put the visitor with two minutes under one tray and the reader with lots of time under the other: drag them, or tap one, then a tray. Press Start reading. Then swap."
+    ],
+    [
+     "how-32-02-wall",
+     "First, make a prediction. Then brush the glowing exhibit: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-32-02-det",
+     "Pick three cards, one at a time. Tap what you see, then name the criterion it fits. Decide if the slide's sentence is strong evidence, and see the answer."
+    ],
+    [
+     "how-32-02-partc",
+     "Pick your park. Build six slides, one for each criterion. Practice with the two-minute timer. Then make your video, or download your slides, and upload the file to Canvas."
+    ]
+   ],
+   "copies": [
+    [
+     "32-02-check",
+     "tools/sparkle/lessons/24-01/audio/24-01-check.mp3"
+    ]
+   ],
+   "reuse": [
+    [
+     "word-evidence",
+     "assets/sparkle/g3sci-17-01/audio-word-evidence.mp3",
+     8
+    ]
+   ],
+   "words": [
+    [
+     "word-criteria",
+     "criteria"
+    ],
+    [
+     "word-constraint",
+     "constraint"
+    ],
+    [
+     "word-model",
+     "model"
+    ],
+    [
+     "word-food-web",
+     "food web"
+    ],
+    [
+     "word-claim",
+     "claim"
+    ]
+   ],
+   "word_take": "Criteria. Constraint. Model. Food web. Claim.",
+   "cost": 1463,
+   "budget": 1500
+  },
+  "33-01": {
+   "clips": [
+    [
+     "opti-1",
+     "At dawn, every thread of a spider web holds up the others."
+    ],
+    [
+     "opti-2",
+     "In a Florida spring, a manatee drifts toward the water plants it eats."
+    ],
+    [
+     "opti-3",
+     "Sun, plants, water, fish, birds, gators. Out here, they're all tied together."
+    ],
+    [
+     "opti-4",
+     "When the rain stops, the marsh begins to dry."
+    ],
+    [
+     "opti-5",
+     "Fish crowd into the last pools, and the birds follow."
+    ],
+    [
+     "opti-6",
+     "People can cut a thread, or help tie it back."
+    ],
+    [
+     "opti-7",
+     "How are all the parts of nature, weather, plants, animals, and people, connected to each other?"
+    ],
+    [
+     "33-01-welcome",
+     "Our film follows the threads that tie a marsh together. First, inspect a lumpy, furry mystery specimen."
+    ],
+    [
+     "33-01-lesson",
+     "Today you're an ecologist. Follow a river to the oysters, run the Flow Test, then trace a drought step by step."
+    ],
+    [
+     "33-01-assign",
+     "Time to show what you learned. Answer with real examples, then draw your own Connection Web."
+    ],
+    [
+     "how-33-01-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the lump, then tap three things you notice."
+    ],
+    [
+     "how-33-01-compare",
+     "Put the sun under one marsh and the rain under the other: drag them, or tap one, then a marsh. Press Start the dry season. Then swap."
+    ],
+    [
+     "how-33-01-wall",
+     "First, make a prediction. Then brush the glowing thread: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-33-01-det",
+     "Pick three cards, one at a time. Tap what you see and name what it connects to. Predict what happens if it changes."
+    ],
+    [
+     "how-33-01-parta",
+     "For each topic, write one real-world example. Use your science words."
+    ],
+    [
+     "how-33-01-partc",
+     "Draw a Connection Web for an ecosystem you choose: five living or nonliving things, joined by arrows. Label each arrow, like sun to sawgrass: gives light."
+    ]
+   ],
+   "copies": [],
+   "reuse": [
+    [
+     "word-ecosystem",
+     "assets/sparkle/g3sci-22-01/audio-word-ecosystem.mp3",
+     9
+    ],
+    [
+     "word-adaptation",
+     "assets/sparkle/g3sci-18-01/audio-word-adaptation.mp3",
+     10
+    ]
+   ],
+   "words": [
+    [
+     "word-interdependence",
+     "interdependence"
+    ],
+    [
+     "word-climate",
+     "climate"
+    ],
+    [
+     "word-food-web",
+     "food web"
+    ],
+    [
+     "word-human-impact",
+     "human impact"
+    ]
+   ],
+   "word_take": "Interdependence. Climate. Food web. Human impact.",
+   "cost": 1488,
+   "budget": 1500
+  },
+  "33-02": {
+   "clips": [
+    [
+     "opti-1",
+     "High in the mountains, every park holds a mystery."
+    ],
+    [
+     "opti-2",
+     "In 1988, giant fires burn across Yellowstone."
+    ],
+    [
+     "opti-3",
+     "When the smoke clears, black trunks stand everywhere."
+    ],
+    [
+     "opti-4",
+     "But look closer. Tiny pine trees are growing back."
+    ],
+    [
+     "opti-5",
+     "Scientists count them, one small square at a time."
+    ],
+    [
+     "opti-6",
+     "On beaches, scientists watch which way the hatchlings go."
+    ],
+    [
+     "opti-7",
+     "Ask. Predict. Collect evidence. You've done it all year."
+    ],
+    [
+     "opti-8",
+     "What have you learned to do as a scientist this year, and how can you prove it?"
+    ],
+    [
+     "33-02-welcome",
+     "It's our season finale! First, inspect two old pages from a real scientist's field book."
+    ],
+    [
+     "33-02-lesson",
+     "Three scenarios, three investigations: a burned forest, a bright beach, and a mountain that's getting warmer."
+    ],
+    [
+     "33-02-assign",
+     "Your last assignment of the year! Show your evidence, draw your year, then premiere your film."
+    ],
+    [
+     "how-33-02-specimen",
+     "Press Inspect specimen. Move the magnifying lens over the page, then tap three things you notice."
+    ],
+    [
+     "how-33-02-compare",
+     "Put the hatchling under one beach and the low lights under the other: drag them, or tap one, then a beach. Press Let the hatchlings go. Then swap."
+    ],
+    [
+     "how-33-02-wall",
+     "First, make a prediction. Then brush the glowing stop: drag across it (or tap it again and again) until the photo shows."
+    ],
+    [
+     "how-33-02-det",
+     "Pick three cards, one at a time. Tap something you see, then name the science topic. Predict what scientists figured out, and see the evidence."
+    ],
+    [
+     "how-33-02-partc",
+     "Make your My Year as a Scientist page. Draw a model of your scenario with at least three labels and arrows that show cause and effect."
+    ]
+   ],
+   "copies": [
+    [
+     "33-02-check",
+     "tools/sparkle/lessons/24-01/audio/24-01-check.mp3"
+    ]
+   ],
+   "reuse": [
+    [
+     "word-evidence",
+     "assets/sparkle/g3sci-17-01/audio-word-evidence.mp3",
+     8
+    ],
+    [
+     "word-pattern",
+     "assets/sparkle/g3sci-19-02/audio-word-pattern.mp3",
+     7
+    ]
+   ],
+   "words": [
+    [
+     "word-investigation",
+     "investigation"
+    ],
+    [
+     "word-model",
+     "model"
+    ],
+    [
+     "word-cause-and-effect",
+     "cause and effect"
+    ],
+    [
+     "word-conclusion",
+     "conclusion"
+    ]
+   ],
+   "word_take": "Investigation. Model. Cause and effect. Conclusion.",
+   "cost": 1422,
+   "budget": 1500
+  }
+ },
+ "vr": {
+  "25": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the park, crew. We film Scene 25, Full of Life. Show me why a park needs many kinds of life, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Medieval, and pick Medieval Forest. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Set the panther and the deer under the trees. Add the owl, the frog and the bromeliad. Then tell me who needs whom."
+    ],
+    [
+     "extra",
+     "Got time? Add one more living thing the park protects. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Pin up the food web, then snip one species. Tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 528,
+   "budget": 650
+  },
+  "26": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the lab, crew. We film Scene 26, Prop Check. Show me how our props are different, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Science, and pick OptimaED Science Lab. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Line up the granite, the golf ball, the soccer ball and the snowball. Pick one property. Then tell me how they differ."
+    ],
+    [
+     "extra",
+     "Got time? Add a tool that measures length. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Read each clue and clear the prop table. Then tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 514,
+   "budget": 650
+  },
+  "27": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the ice cave, crew. We film Scene 27, The Puddle Case. Show me how heat changes water, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Ice, and pick Ice Caverns. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Build a cold side and a warm side. Put the ice berg where it stays frozen. Then tell me what water is on each side."
+    ],
+    [
+     "extra",
+     "Got time? Add a model of one tiny piece of water. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Turn the heat dial and watch the water change. Then tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 516,
+   "budget": 650
+  },
+  "28": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the playground, crew. We film Scene 28, Lights, Sound, Action. Show me five kinds of energy, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Playground, and pick Playground. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Place the lantern, the firefly, the radio, the bicycle and the solar panel. Then tell me what energy each one shows."
+    ],
+    [
+     "extra",
+     "Got time? Add a lamp that lights up a room. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Test each prop with three meters. Then tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 510,
+   "budget": 650
+  },
+  "29": {
+   "clips": [
+    [
+     "brief",
+     "Welcome back to the forest, crew. We film Scene 29, Who Fits Here? Show me who belongs in the Everglades, and who does not."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Tranquil, and pick Tranquil Forest MEGA. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Put the alligator, the snake, the butterfly and the dragonfly on the ground. Add the ice berg. Then tell me what does not fit."
+    ],
+    [
+     "extra",
+     "Got time? Add a plant that holds rain water for frogs. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Turn the wet season into the dry season. Then help each animal find water."
+    ]
+   ],
+   "reuse": [],
+   "cost": 551,
+   "budget": 650
+  },
+  "30": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the rainforest, crew. We film Scene 30, Hide and Seek. Hide the animals where they blend in, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Tropical, and pick Tropical Rainforest. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Hide the frog and the snake where they blend in. Show off the butterfly. Perch the eagle up high. Then tell me how they hide."
+    ],
+    [
+     "extra",
+     "Got time? Add a plant where a little frog could hide. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Build an animal for each Florida home. Then tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 541,
+   "budget": 650
+  },
+  "31": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the countryside, crew. We film Scene 31, Threat and Fix. Pair each threat with a fix, then take the shot."
+    ],
+    [
+     "step3",
+     "Put the lionfish by the net, and the truck by the shovel. Set the panther between them. Then tell me each threat and fix."
+    ],
+    [
+     "extra",
+     "Got time? Add a clean way to make power. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Design a safe crossing for a panther. Then test it and make it better."
+    ]
+   ],
+   "reuse": [
+    [
+     "step2",
+     "assets/sparkle/vr-19/audio/opti-step2.mp3",
+     102
+    ]
+   ],
+   "cost": 417,
+   "budget": 650
+  },
+  "32": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the park, crew. We film Scene 32, Park Passport. Show me how the living things here need each other."
+    ],
+    [
+     "step3",
+     "Set the bison, the bear, the deer, the eagle and the flowers in the park. Then tell me who needs whom, and what."
+    ],
+    [
+     "extra",
+     "Got time? Add a big cat that hunts in the mountains. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Predict what happens when wolves come home. Then run it and see."
+    ]
+   ],
+   "reuse": [
+    [
+     "step2",
+     "assets/sparkle/vr-20/audio/opti-step2.mp3",
+     99
+    ]
+   ],
+   "cost": 409,
+   "budget": 650
+  },
+  "33": {
+   "clips": [
+    [
+     "brief",
+     "Welcome to the premiere, crew. We film Scene 33, Premiere Night. Show me how everything is connected, then take the shot."
+    ],
+    [
+     "step2",
+     "Put on your headset. Click Explore, type Gallery, and pick Optima Gallery. Then click Begin Solo."
+    ],
+    [
+     "step3",
+     "Set up the sun, the water cycle, the frog, the eagle and the shovel. Then tell me how each one connects to the next."
+    ],
+    [
+     "extra",
+     "Got time? Add a special guest to the premiere. That shot is just for VR crews."
+    ],
+    [
+     "studio",
+     "No headset today? Come to the studio. Light up every frame of our season reel. Then tell me what you think."
+    ]
+   ],
+   "reuse": [],
+   "cost": 519,
+   "budget": 650
+  }
+ }
+}

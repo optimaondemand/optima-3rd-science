@@ -798,7 +798,7 @@
  "keyIdea": "Everything in nature is connected. Weather shapes which plants grow. Plants shape which animals survive. Animals shape the soil and water. A change in one part causes a chain of changes through the rest. This is a system: a set of parts that depend on each other. People can harm any part of the system, and people can choose to protect it.",
  "det": {
   "look": "Five real Florida places where living things depend on each other. Each card shows one. Under the cards is an evidence chart, a table that holds what you figure out.",
-  "do": "Pick 3 cards, one at a time. Tap something you see, then name what it connects to. Predict what happens if it changes, and see the evidence.",
+  "do": "Pick three cards, one at a time. Tap what you see and name what it connects to. Predict what happens if it changes.",
   "noun": "Card",
   "need": 3,
   "inferQ": "What does it connect to?",
@@ -1350,7 +1350,7 @@
    ]
   },
   "partC": {
-   "do": "Draw a Connection Web for any real ecosystem you choose. Show at least 5 living or nonliving things. Connect them with arrows, and write on each arrow what the connection is (like sun → sawgrass: gives light).",
+   "do": "Draw a Connection Web for an ecosystem you choose: five living or nonliving things, joined by arrows. Label each arrow, like sun to sawgrass: gives light.",
    "labels": [
     "My 5 things, and what one of my arrows means",
     "Where people fit: does their arrow point toward the ecosystem, away from it, or both?"
